@@ -77,7 +77,7 @@ if (acc[cur]) {
 }
 ```
 
-[  ] stands for the key. It checks if the accumulator already contains a certain number. When it knows the number already it adds one to that specific number, else it creates a new number wit h1 as a value.
+[  ] stands for the key. It checks if the accumulator already contains a certain number. When it knows the number already it adds one to that specific number, else it creates a new number with 1 as a starting value.
 
 You can also read the array from right to left instead of left to right by using .reduceRight()
 
