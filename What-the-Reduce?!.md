@@ -77,7 +77,7 @@ if (acc[cur]) {
 
 You can also read the array from right to left instead of left to right by using .reduceRight()
 
-Higher Order Function
+## Higher Order Function
 
 You can also give a variable to the reducer. For example:
 
