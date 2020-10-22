@@ -1,4 +1,4 @@
-## What the Reduce?!
+## What is Reduce
 
 Reduce is a multi tool that you can use on an Array when filter or map doesn't work. You can basically customize reduce into anything you want. It does not modify the original array.
 
@@ -30,6 +30,10 @@ array.reduce((sum, arrayItem) ⇒ sum + arrayItem.amount, 0)
 
 This function will count each arrayItem.amount and summarize it into the sum variable.
 
+
+## More advanced Reduce
+
+
 A more advanced way of typing a reduce function is made the following way.
 
 ```jsx
@@ -40,7 +44,7 @@ Notice how much smaller this is?
 
 
 
-You can use these kind of variables in a reduce function:
+### You can use these kind of variables in a reduce function:
 
 **Accumulator** - Stores the newest value that is returned
 
