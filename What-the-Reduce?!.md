@@ -10,11 +10,15 @@ array.reduce(reducer, initialValue)
 
 **initialValue -** is the starting value.
 
+
+
+
 ```jsx
 const array = [20, 50, 80, 110]
 ```
 
-sum starts at 0
+sum starts at 0.
+
 Always needs an object, array, string or number at the end!
 
 
@@ -33,6 +37,8 @@ array.reduce((acc, cur) ⇒ acc + cur)
 ```
 
 Notice how much smaller this is?
+
+
 
 You can use these kind of variables in a reduce function:
 
