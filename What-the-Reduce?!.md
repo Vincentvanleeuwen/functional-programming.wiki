@@ -14,9 +14,9 @@ array.reduce(reducer, initialValue)
 const array = [20, 50, 80, 110]
 ```
 
-                      sum = 0                                               Always needs an object (or number)!
+sum starts at 0
+Always needs an object, array, string or number at the end!
 
-                       v                                                                      v
 
 ```jsx
 array.reduce((sum, arrayItem) ⇒ sum + arrayItem.amount, 0)
