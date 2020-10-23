@@ -98,3 +98,48 @@ const reduceOdd = (acc, cur) => {
 numberArray.reduce(reduceEven, [])
 numberArray.reduce(reduceOdd, [])
 ```
+
+## Examples in my own code
+
+First I wanted to start with a simple reduce function that checks for the amount of times a color occurs.
+```jsx
+ // Checks how many times a color code exists.
+  let occurrences = correctData.reduce((acc, cur) => {
+
+    // This is a Ternary Operator. It's basically the same as an if-else statement, just written a lot shorter.
+    acc[cur] ? acc[cur]++ : acc[cur] = 1;
+    return acc;
+  }, []);
+
+  console.log(occurrences);
+```
+
+When the occurance example seemed to work, I wanted to challenge myself by trying to restructure the whole data set using reduce.
+```jsx
+ cleanAllData = (json) => {
+  console.log('source data =', json);
+
+  let keys = Object.keys(json[0]); // Get all questions
+
+  let newData = json.reduce((acc, cur) => {
+
+    // For each question, create a question if it doesn't exist and push the answers
+    keys.forEach(keys => {
+      
+      if(!acc[keys]) {
+        acc[keys] = []
+      }
+
+      // Add the answer (cur) to the question (key)
+      acc[keys].push(cur[keys]);
+
+    });
+
+    return acc;
+
+  }, {});
+
+  console.log('newData', newData);
+ };
+```
+
