@@ -143,3 +143,7 @@ When the occurance example seemed to work, I wanted to challenge myself by tryin
  };
 ```
 
+
+
+Source:
+https://www.digitalocean.com/community/tutorials/js-finally-understand-reduce
