@@ -83,7 +83,8 @@ You can also read the array from right to left instead of left to right by using
 
 ## Higher Order Function
 
-You can also give a variable to the reducer. For example:
+You can also give a variable to the reducer. This helps bring structure to your code.
+For example:
 
 ```jsx
 const reduceEven = (acc, cur) ⇒ {
