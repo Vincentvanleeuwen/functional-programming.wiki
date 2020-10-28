@@ -4,7 +4,7 @@
 
 ### Expectations
 I'm expecting that when you change to an electric car you will have more difficulty finding a parking spots if you need to charge your car.
-Amsterdam also stated they want to remove more parking spots, and will only allow electric cars in 2030. Because of this, it makes it easier to park since there won't be other cars to steal your parking spot.
+Amsterdam also stated they want to remove more parking spots, and will only allow electric cars in 2030. Because of this, it makes it easier to park since there'll only be other electric cars to steal your parking spot.
 
 ### Data sets linked to this research question
 Charging Points —> [SPECIFICATIES PARKEERGEBIED RDW](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s)
