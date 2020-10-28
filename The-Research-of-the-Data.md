@@ -1,6 +1,6 @@
 ## Research Question
 
-# **Is it still easy to park in amsterdam when changing to an electric card**
+# **Is it still easy to park in amsterdam when changing to an electric card?**
 
 ### Data sets linked to this research question
 Laadpunten —> [https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s)
