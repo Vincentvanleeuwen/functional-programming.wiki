@@ -27,7 +27,6 @@ How many handicapped parking spots are available per 100 people?
 
 Correlation between fewer cars and the amount of accidents within Amsterdam.
 
-Ban of certain cars in 2030 —> [https://nos.nl/artikel/2282977-amsterdam-wil-benzine-en-dieselauto-s-verbieden-in-2030.html](https://nos.nl/artikel/2282977-amsterdam-wil-benzine-en-dieselauto-s-verbieden-in-2030.html)
 
 
 
@@ -40,4 +39,6 @@ How can I compare parking spots when I don't know where each parking spot is?
 In some townships, changing the parking free by 10 cents can increase revenue by 77.000 euro's per year. 
 
 Types of parking spots? electric spots versus normal spots.
+
+Ban of certain cars in 2030 —> [https://nos.nl/artikel/2282977-amsterdam-wil-benzine-en-dieselauto-s-verbieden-in-2030.html](https://nos.nl/artikel/2282977-amsterdam-wil-benzine-en-dieselauto-s-verbieden-in-2030.html)
 
