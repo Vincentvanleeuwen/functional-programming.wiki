@@ -8,13 +8,16 @@ Laadpunten —> [https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATI
 
 Elektrische auto —> [https://ev-database.nl/cheatsheet/actieradius-elektrische-auto](https://ev-database.nl/cheatsheet/actieradius-elektrische-auto)
 
+
+
+## Other Questions
+
 **Is it worth for a citizen in Amsterdam to make the change to an electric car when looking at the oil and electricity prices, amount of parking available and the average price of the car itself?**
 
 Oil prices —> [https://beta-dataportal.cbs.nl/detail/CBS/80416ned](https://beta-dataportal.cbs.nl/detail/CBS/80416ned)
 
 Elektriciteitsprijzen —> [https://www.cbs.nl/nl-nl/cijfers/detail/84672NED](https://www.cbs.nl/nl-nl/cijfers/detail/84672NED)
 
-** Other Questions
 Can Amsterdam reach their goal of everyone driving an electric car before the year 2030?
 
 What is the most common pricing for a parking spots in towns compared to cities?
