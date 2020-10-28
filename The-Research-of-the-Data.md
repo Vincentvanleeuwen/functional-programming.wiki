@@ -23,7 +23,7 @@ GeoLocation ->
 - AreaID
 - AreaGeometryAsText
 
-Elektrische auto —> [https://ev-database.nl/cheatsheet/actieradius-elektrische-auto](https://ev-database.nl/cheatsheet/actieradius-elektrische-auto)
+Elektrische auto —> [EV Database](https://ev-database.nl/cheatsheet/actieradius-elektrische-auto)
 // Waiting for permission to use this data.
 
 
