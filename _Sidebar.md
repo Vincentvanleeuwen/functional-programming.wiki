@@ -1,7 +1,7 @@
 **Process**
  
 * **[Debriefing](https://github.com/Vincentvanleeuwen/functional-programming/wiki/Debriefing)**
-* **[Parking Data Research](https://github.com/Vincentvanleeuwen/functional-programming/wiki/The-Research-of-the-Data)**
+* **[Research Question](https://github.com/Vincentvanleeuwen/functional-programming/wiki/The-Research-of-the-Data)**
 
  
 **What I've Learned**
