@@ -1,9 +1,9 @@
-**kan je nog gemakkelijk parkeren in Amsterdam wanneer je overstapt op een elektrische auto?**
+## Research Question
+
+**Is it still easy to park in amsterdam when changing to an electric card**
 
 Laadpunten —> [https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s)
-
 [https://www.oplaadpalen.nl/](https://www.oplaadpalen.nl/)
-
 [https://data.amsterdam.nl/data/geozoek/?modus=kaart&lagen=opldp-nlpb%3A1|opldp-nlpnb%3A1&legenda=true&locatie=52.3812097%2C4.90112&zoom=9](https://data.amsterdam.nl/data/geozoek/?modus=kaart&lagen=opldp-nlpb%3A1%7Copldp-nlpnb%3A1&legenda=true&locatie=52.3812097%2C4.90112&zoom=9)
 
 Elektrische auto —> [https://ev-database.nl/cheatsheet/actieradius-elektrische-auto](https://ev-database.nl/cheatsheet/actieradius-elektrische-auto)
