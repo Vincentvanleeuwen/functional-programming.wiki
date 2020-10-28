@@ -3,7 +3,7 @@
 ### Is it still easy to park in Amsterdam when changing to an electric car?
 - How many parking spots are there in Amsterdam?
 - How many charging points are available in Amsterdam?
-
+- How many of the handicapped parking spots include a charging point?
 
 ### Expectations
 I'm expecting that when you change to an electric car you will have more difficulty finding a parking spots if you need to charge your car.
