@@ -6,7 +6,7 @@
 - How many of the handicapped parking spots include a charging point?
 
 ### Expectations
-I'm expecting that when you change to an electric car you will have **more** difficulty finding a parking spot if you need to charge your car.
+I'm expecting that when you change to an electric car you will have **more** difficulty finding a parking spot, especially if you need to charge your car.
 Amsterdam also stated they will only allow electric cars in 2030. Because of this, it makes it easier to park since there'll only be other electric cars to steal your parking spot.
 
 ### Data sets linked to this research question
