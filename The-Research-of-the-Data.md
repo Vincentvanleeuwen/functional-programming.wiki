@@ -7,12 +7,11 @@ I'm expecting that when you change to an electric car you will have more difficu
 Amsterdam also stated they want to remove more parking spots, and will only allow electric cars in 2030. Because of this, it makes it easier to park since there won't be other cars to steal your parking spot.
 
 ### Data sets linked to this research question
-Charging Points —> [https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s)
-[https://www.oplaadpalen.nl/](https://www.oplaadpalen.nl/)
+Charging Points —> [SPECIFICATIES PARKEERGEBIED RDW](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s)
+[Oplaadpalen.nl](https://www.oplaadpalen.nl/)
+[GeoMap Amsterdam](https://data.amsterdam.nl/data/geozoek/?modus=kaart&lagen=opldp-nlpb%3A1%7Copldp-nlpnb%3A1&legenda=true&locatie=52.3812097%2C4.90112&zoom=9)
 
-[https://data.amsterdam.nl/data/geozoek/?modus=kaart&lagen=opldp-nlpb%3A1|opldp-nlpnb%3A1&legenda=true&locatie=52.3812097%2C4.90112&zoom=9](https://data.amsterdam.nl/data/geozoek/?modus=kaart&lagen=opldp-nlpb%3A1%7Copldp-nlpnb%3A1&legenda=true&locatie=52.3812097%2C4.90112&zoom=9)
-
-GeoLocation -> [https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7)
+GeoLocation -> [GEOMETRIE GEBIED RDW](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7)
 
 
 Elektrische auto —> [https://ev-database.nl/cheatsheet/actieradius-elektrische-auto](https://ev-database.nl/cheatsheet/actieradius-elektrische-auto)
