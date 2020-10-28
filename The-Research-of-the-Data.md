@@ -1,13 +1,13 @@
 ## Research Question
 
-### Is it still easy to park in Amsterdam when changing to an electric car?
+### How does changing to an electric car impact your parking availability in Amsterdam?
 - How many parking spots are there in Amsterdam?
 - How many charging points are available in Amsterdam?
 - How many of the handicapped parking spots include a charging point?
 
 ### Expectations
-I'm expecting that when you change to an electric car you will have more difficulty finding a parking spots if you need to charge your car.
-Amsterdam also stated they want to remove more parking spots, and will only allow electric cars in 2030. Because of this, it makes it easier to park since there'll only be other electric cars to steal your parking spot.
+I'm expecting that when you change to an electric car you will have **more** difficulty finding a parking spot if you need to charge your car.
+Amsterdam also stated they will only allow electric cars in 2030. Because of this, it makes it easier to park since there'll only be other electric cars to steal your parking spot.
 
 ### Data sets linked to this research question
 Charging Points —> 
