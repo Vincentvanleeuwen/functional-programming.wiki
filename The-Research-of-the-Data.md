@@ -29,9 +29,8 @@ GeoLocation ->
 - AreaDesc
 Area description contains the city or town the parking garages are in.
 
-Elektrische auto —> [EV Database](https://ev-database.nl/cheatsheet/actieradius-elektrische-auto)
-// Waiting for permission to use this data.
-
+By Comparing these two data sets I can find the location of the parking area by extracting it from the AreaDesc column.
+If I'm unable to find the location of a parking area I will leave the parking area out of the data. Therefore that means there will be a slight error margin.
 
 ## Other Questions
 
