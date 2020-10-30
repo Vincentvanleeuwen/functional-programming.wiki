@@ -13,7 +13,8 @@ Amsterdam also stated they will only allow electric cars in 2030. Because of thi
 Charging Points —> 
 [SPECIFICATIES PARKEERGEBIED RDW](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-SPECIFICATIES-PARKEERGEBIED/b3us-f26s)
 - AreaID
-- chargingPointCapacity
+- ChargingPointCapacity
+- Capacity
 
 [Oplaadpalen.nl](https://www.oplaadpalen.nl/)
 [GeoMap Amsterdam](https://data.amsterdam.nl/data/geozoek/?modus=kaart&lagen=opldp-nlpb%3A1%7Copldp-nlpnb%3A1&legenda=true&locatie=52.3812097%2C4.90112&zoom=9)
