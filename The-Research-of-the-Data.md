@@ -20,10 +20,6 @@ Charging Points —>
 [GeoMap Amsterdam](https://data.amsterdam.nl/data/geozoek/?modus=kaart&lagen=opldp-nlpb%3A1%7Copldp-nlpnb%3A1&legenda=true&locatie=52.3812097%2C4.90112&zoom=9)
 
 GeoLocation -> 
-[GEOMETRIE GEBIED RDW](https://opendata.rdw.nl/Parkeren/Open-Data-Parkeren-GEOMETRIE-GEBIED/nsk3-v9n7)
-- AreaID
-- AreaGeometryAsText
-
 [GEO PARKEER GARAGES RDW](https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34)
 - AreaID
 - AreaDesc
