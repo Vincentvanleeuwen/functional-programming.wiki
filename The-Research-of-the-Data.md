@@ -23,6 +23,7 @@ GeoLocation ->
 [GEO PARKEER GARAGES RDW](https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34)
 - AreaID
 - AreaDesc
+
 Area description contains the city or town the parking garages are in.
 
 By Comparing these two data sets I can find the location of the parking area by extracting it from the AreaDesc column.
