@@ -16,9 +16,6 @@ Charging Points —>
 - ChargingPointCapacity
 - Capacity
 
-[Oplaadpalen.nl](https://www.oplaadpalen.nl/)
-[GeoMap Amsterdam](https://data.amsterdam.nl/data/geozoek/?modus=kaart&lagen=opldp-nlpb%3A1%7Copldp-nlpnb%3A1&legenda=true&locatie=52.3812097%2C4.90112&zoom=9)
-
 GeoLocation -> 
 [GEO PARKEER GARAGES RDW](https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34)
 - AreaID
