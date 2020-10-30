@@ -24,6 +24,11 @@ GeoLocation ->
 - AreaID
 - AreaGeometryAsText
 
+[GEO PARKEER GARAGES RDW](https://opendata.rdw.nl/Parkeren/GEO-Parkeer-Garages/t5pc-eb34)
+- AreaID
+- AreaDesc
+Area description contains the city or town the parking garages are in.
+
 Elektrische auto —> [EV Database](https://ev-database.nl/cheatsheet/actieradius-elektrische-auto)
 // Waiting for permission to use this data.
 
