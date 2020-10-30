@@ -42,7 +42,7 @@ const mapDataSets = (endPoints) => {
           delete entry[value];
           console.log('afterDelete=====', Object.entries(entry));
         }
-      });	
+      };	
 
 
     });	
