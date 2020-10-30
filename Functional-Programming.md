@@ -31,7 +31,7 @@ If you were to apply currying to this function, it'd end up something like this.
   }
  }
 ```
-The reason why we use currying because if you write it down like this, you can use the function like this:
+The reason why we use currying is because if you write it down like this, you can use the function like this:
 ```jsx
  const multiplyBy3 = multiply(3);
  multiplyBy3(5) // Returns: 15!
