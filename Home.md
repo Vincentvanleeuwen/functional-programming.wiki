@@ -6,6 +6,7 @@
  
 **What I've Learned**
 
- * **[What the Reduce?!](https://github.com/Vincentvanleeuwen/functional-programming/wiki/What-the-Reduce%3F!)**
- * **[Filtering a Reduced Array](https://github.com/Vincentvanleeuwen/functional-programming/wiki/Filtering-a-Reduced-Array)**
+ * **[Functional Programming](https://github.com/Vincentvanleeuwen/functional-programming/wiki/Functional-Programming)**
  * **[Checking for Hex codes](https://github.com/Vincentvanleeuwen/functional-programming/wiki/Checking-for-a-Hex-code)**
+ * **[Loading in Multiple Endpoints](https://github.com/Vincentvanleeuwen/functional-programming/wiki/Loading-in-Multiple-Endpoints)**
+* **[Mapping Through the Data](https://github.com/Vincentvanleeuwen/functional-programming/wiki/Mapping-Through-the-Data)**
