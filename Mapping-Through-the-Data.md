@@ -24,6 +24,7 @@ const allEndpoints = endPoints.map(endPoint => {
   });
 ```
 
+I tried making use of the delete keyword to actually delete certain columns out of the data sets. However at this point it was only deleting one of the columns, instead of all of them.
 ```jsx
 const mapDataSets = (endPoints) => {
 
@@ -49,5 +50,44 @@ const mapDataSets = (endPoints) => {
  });
 }
       
+```
 
+So I went to sleep and thought about what I could do different tomorrow.
+I decided to loop over each entry and check if the entry doesn't contain one of the allowedColumns. Once it has checked that there isn't an allowed column with such a name, it'll delete it.
+
+```jsx
+const mapDataSets = (endPoints) => {
+
+  // Loop through the available data sets
+  return endPoints.map(endPoint => {
+
+    // Loop through each entry of the data set
+    return endPoint.map(entry => {
+
+        // Loop over each object from an endPoint
+        let newEntry = Object.entries(entry).map(column => {
+
+          // Check if the key doesn't match one of the allowed columns
+          if(!allowedColumns.includes(column[0])) {
+
+            delete column[0];
+            delete column[1];
+
+          } else {
+
+            return column;
+
+          }
+
+        });
+
+        // Return all entries that are not undefined
+        return newEntry.filter(entry => entry !== undefined);
+
+
+    });
+
+  });
+
+};
 ```
