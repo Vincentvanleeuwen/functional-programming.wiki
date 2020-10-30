@@ -1,7 +1,7 @@
 **Process**
  
 * **[Debriefing](https://github.com/Vincentvanleeuwen/functional-programming/wiki/Debriefing)**
-* **[Research Question](https://github.com/Vincentvanleeuwen/functional-programming/wiki/The-Research-of-the-Data)**
+* **[The Research of the Data](https://github.com/Vincentvanleeuwen/functional-programming/wiki/The-Research-of-the-Data)**
 * **[Concept](https://github.com/Vincentvanleeuwen/functional-programming/wiki/Concept)**
 
  
