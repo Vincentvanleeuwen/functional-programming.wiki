@@ -5,6 +5,14 @@ In functional programming It's necessary to have a good structure to your projec
 **Helpers** are functions that only can be applied to the current project
 **Modules** are all the main functions in the project.
 The main concept of composition is that you make small components so that they can be easily reused in different parts of your project.
+An example for a project directory is shown below.
+```jsx
+|-- Utils
+|-- Helpers
+|-- Modules
+| Index.js
+| Package.json
+```
 
 ## Currying
 
