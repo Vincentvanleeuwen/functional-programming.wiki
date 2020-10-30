@@ -1,15 +1,1 @@
----
----
----
----
----
----
----
----
----
----
----
----
----
----
----
+ * **[What the Reduce?!](https://github.com/Vincentvanleeuwen/functional-programming/wiki/What-the-Reduce%3F!)**
