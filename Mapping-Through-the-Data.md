@@ -55,6 +55,8 @@ const mapDataSets = (endPoints) => {
 So I went to sleep and thought about what I could do different tomorrow.
 I decided to loop over each entry and check if the entry doesn't contain one of the allowedColumns. Once it has checked that there isn't an allowed column with such a name, it'll delete it.
 
+Delete doesn't delete the entry itself, just the value. So I also had to make a filter function that filters out all the empty values, and creates the needed structure.
+
 ```jsx
 const mapDataSets = (endPoints) => {
 
